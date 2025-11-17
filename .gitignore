@@ -1,0 +1,13 @@
+# Ignore Node dependencies
+language-tutor-backend/node_modules
+language-tutor-app/node_modules
+
+# Ignore Expo cache
+language-tutor-app/.expo
+language-tutor-app/.expo-shared
+
+# Ignore environment variables (contains API keys)
+language-tutor-backend/.env
+
+# Ignore macOS files
+.DS_Store
